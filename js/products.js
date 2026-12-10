@@ -6,7 +6,7 @@ const PRODUCTS = [
     name: "Tabby Leather Shoulder Bag",
     price: "\u20ac395",
     image: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600&q=80",
-    url: "AFFILIATE_LINK_HERE"
+    url: "https://www.farfetch.com/shopping/women/search?q=coach%20tabby"
   },
   {
     id: "bag-2",
@@ -15,7 +15,7 @@ const PRODUCTS = [
     name: "Jet Set Large Tote",
     price: "\u20ac428",
     image: "https://images.unsplash.com/photo-1591561954557-26941169b49e?w=600&q=80",
-    url: "AFFILIATE_LINK_HERE"
+    url: "https://www.farfetch.com/shopping/women/search?q=michael%20kors%20jet%20set"
   },
   {
     id: "bag-3",
@@ -24,7 +24,7 @@ const PRODUCTS = [
     name: "Num\u00e9ro Un Structured Bag",
     price: "\u20ac450",
     image: "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600&q=80",
-    url: "AFFILIATE_LINK_HERE"
+    url: "https://polene-paris.com/en/collections/handbags"
   },
   {
     id: "shoes-1",
@@ -33,7 +33,7 @@ const PRODUCTS = [
     name: "Romy 85 Pumps",
     price: "\u20ac595",
     image: "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600&q=80",
-    url: "AFFILIATE_LINK_HERE"
+    url: "https://www.farfetch.com/shopping/women/search?q=jimmy%20choo%20romy"
   },
   {
     id: "shoes-2",
@@ -42,7 +42,7 @@ const PRODUCTS = [
     name: "Horsebit Loafers",
     price: "\u20ac890",
     image: "https://images.unsplash.com/photo-1614252369475-531eba835eb1?w=600&q=80",
-    url: "AFFILIATE_LINK_HERE"
+    url: "https://www.farfetch.com/shopping/women/search?q=gucci%20horsebit%20loafer"
   },
   {
     id: "shoes-3",
@@ -51,7 +51,7 @@ const PRODUCTS = [
     name: "Lana Strappy Heels",
     price: "\u20ac120",
     image: "https://images.unsplash.com/photo-1518049362265-d5b2a6467637?w=600&q=80",
-    url: "AFFILIATE_LINK_HERE"
+    url: "https://www.stevemadden.com/collections/womens-heels"
   },
   {
     id: "acc-1",
@@ -60,7 +60,7 @@ const PRODUCTS = [
     name: "Triomphe Silk Scarf",
     price: "\u20ac395",
     image: "https://images.unsplash.com/photo-1601924994987-69e26d50dc26?w=600&q=80",
-    url: "AFFILIATE_LINK_HERE"
+    url: "https://www.farfetch.com/shopping/women/search?q=celine%20scarf"
   },
   {
     id: "acc-2",
@@ -69,7 +69,7 @@ const PRODUCTS = [
     name: "Intrecciato Leather Belt",
     price: "\u20ac550",
     image: "https://images.unsplash.com/photo-1624222247344-550fb60583dc?w=600&q=80",
-    url: "AFFILIATE_LINK_HERE"
+    url: "https://www.farfetch.com/shopping/women/search?q=bottega%20veneta%20belt"
   },
   {
     id: "acc-3",
@@ -78,6 +78,6 @@ const PRODUCTS = [
     name: "Classic Aviator Sunglasses",
     price: "\u20ac165",
     image: "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600&q=80",
-    url: "AFFILIATE_LINK_HERE"
+    url: "https://www.farfetch.com/shopping/women/search?q=ray-ban%20aviator"
   }
 ];
