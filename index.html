@@ -3,11 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>D.M INDUSTRY — Curated Luxury for Her</title>
-  <meta name="description" content="Hand-picked designer bags, shoes and accessories for women. Compare the best luxury pieces and shop smarter.">
-  <meta property="og:title" content="D.M INDUSTRY — Curated Luxury for Her">
-  <meta property="og:description" content="Hand-picked designer bags, shoes and accessories for women.">
+  <title>D.M INDUSTRY — Luxury With Edge | Designer Bags, Shoes & Accessories for Women</title>
+  <meta name="description" content="A street-luxe edit of designer bags, shoes and accessories for women. We track timeless luxury pieces and the best prices across trusted retailers.">
+  <meta property="og:title" content="D.M INDUSTRY — Luxury With Edge">
+  <meta property="og:description" content="A street-luxe edit of designer bags, shoes and accessories for women.">
   <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;700;800;900&family=Playfair+Display:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -18,63 +21,118 @@
         <a href="category/bags.html">Bags</a>
         <a href="category/shoes.html">Shoes</a>
         <a href="category/accessories.html">Accessories</a>
-        <a href="#about">About</a>
+        <a href="#edit">The Edit</a>
       </nav>
     </div>
   </header>
 
+  <div class="ticker">
+    <div class="ticker-track">
+      DESIGNER PICKS &nbsp;•&nbsp; LUXE WITH EDGE &nbsp;•&nbsp; TIMELESS OVER TRENDY &nbsp;•&nbsp; SMART PRICES &nbsp;•&nbsp; DESIGNER PICKS &nbsp;•&nbsp; LUXE WITH EDGE &nbsp;•&nbsp; TIMELESS OVER TRENDY &nbsp;•&nbsp; SMART PRICES &nbsp;•&nbsp;
+    </div>
+  </div>
+
   <section class="hero">
     <div class="container">
-      <p class="hero-kicker">Curated luxury, smart prices</p>
-      <h1>Designer pieces worth every euro</h1>
-      <p class="hero-sub">We track the best luxury fashion for women — bags, shoes and accessories — so you buy the right piece at the right price.</p>
-      <a href="#picks" class="btn">Explore this week's picks</a>
+      <p class="hero-kicker">The street-luxe edit — new drops every week</p>
+      <h1>Luxury<br>with <em>edge</em></h1>
+      <p class="hero-sub">We hunt the <strong>designer bags, shoes and accessories</strong> actually worth the money — the timeless pieces, the quiet flexes, the smart prices. No noise, no fast fashion. Just the edit.</p>
+      <a href="#picks" class="btn">Shop this week's edit</a>
+      <a href="#edit" class="btn btn-ghost">Read the guides</a>
     </div>
   </section>
 
   <section class="section" id="picks">
     <div class="container">
-      <h2 class="section-title">This week's picks</h2>
+      <div class="section-head">
+        <h2 class="section-title">This week's <em>edit</em></h2>
+        <a class="section-link" href="category/bags.html">View all &rarr;</a>
+      </div>
       <div class="grid" id="featured-grid"></div>
     </div>
   </section>
 
-  <section class="section section-alt">
+  <section class="section section-alt" id="categories">
     <div class="container">
-      <h2 class="section-title">Shop by category</h2>
+      <div class="section-head">
+        <h2 class="section-title">Shop by <em>category</em></h2>
+      </div>
       <div class="categories">
         <a href="category/bags.html" class="category-card">
+          <span class="category-num">01</span>
           <h3>Designer Bags</h3>
-          <p>Totes, shoulder bags and clutches from the houses that matter.</p>
+          <p>Totes, shoulder bags and clutches from the houses that matter — chosen for resale value and timeless design.</p>
         </a>
         <a href="category/shoes.html" class="category-card">
+          <span class="category-num">02</span>
           <h3>Luxury Shoes</h3>
-          <p>Heels, loafers and sneakers with timeless silhouettes.</p>
+          <p>Pumps, loafers and heels with silhouettes that outlive every trend cycle.</p>
         </a>
         <a href="category/accessories.html" class="category-card">
+          <span class="category-num">03</span>
           <h3>Accessories</h3>
-          <p>Scarves, belts, sunglasses and jewellery to finish the look.</p>
+          <p>Silk scarves, leather belts and eyewear — the details that finish the look.</p>
         </a>
       </div>
     </div>
   </section>
 
-  <section class="section" id="about">
-    <div class="container about">
-      <h2 class="section-title">How it works</h2>
+  <section class="section" id="edit">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">The <em>edit</em> — our guides</h2>
+      </div>
+      <div class="edits">
+        <a href="guides/best-designer-bags-under-500.html" class="edit-card">
+          <span class="edit-tag">Buying Guide</span>
+          <h3>Best designer bags under €500</h3>
+          <p>Entry-level luxury that still holds value — the smart first designer bag, and where to buy it safely.</p>
+          <span class="edit-cta">Read the guide &rarr;</span>
+        </a>
+        <a href="guides/timeless-luxury-shoes.html" class="edit-card">
+          <span class="edit-tag">Investment Edit</span>
+          <h3>Timeless luxury shoes worth the investment</h3>
+          <p>The silhouettes — from the classic pump to the horsebit loafer — that never leave the rotation.</p>
+          <span class="edit-cta">Read the guide &rarr;</span>
+        </a>
+        <a href="guides/accessories-that-elevate.html" class="edit-card">
+          <span class="edit-tag">Style Guide</span>
+          <h3>Accessories that elevate every outfit</h3>
+          <p>How three small details — a scarf, a belt, a pair of sunglasses — read as luxury without shouting.</p>
+          <span class="edit-cta">Read the guide &rarr;</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="about">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">How it <em>works</em></h2>
+      </div>
       <div class="about-grid">
-        <div><h3>1. We curate</h3><p>Our team selects standout pieces from trusted luxury retailers every week.</p></div>
-        <div><h3>2. You click</h3><p>Each pick links straight to the official retailer's product page.</p></div>
-        <div><h3>3. You buy safely</h3><p>You pay the retailer directly, at no extra cost. We may earn a small commission.</p></div>
+        <div><span class="num">01</span><h3>We curate</h3><p>Every piece in the edit is selected from trusted official retailers — checked on design, quality and value retention.</p></div>
+        <div><span class="num">02</span><h3>You click</h3><p>Each pick links straight to the official retailer's page, so you always buy from the source.</p></div>
+        <div><span class="num">03</span><h3>You buy safely</h3><p>You pay the retailer directly, at the same price. We may earn a small commission — it never costs you more.</p></div>
       </div>
     </div>
   </section>
 
   <footer class="footer">
-    <div class="container">
-      <p class="footer-logo">D.M<span>INDUSTRY</span></p>
-      <p class="disclosure">Disclosure: some links on this site are affiliate links. If you buy through them, we may earn a commission at no extra cost to you.</p>
-      <p>&copy; 2026 D.M INDUSTRY. All rights reserved.</p>
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-logo">D.M<span>INDUSTRY</span></p>
+        <p class="disclosure">Disclosure: some links on this site are affiliate links. If you buy through them, we may earn a commission at no extra cost to you. Prices shown are indicative and may change on the retailer's site.</p>
+        <p class="copyright">&copy; 2026 D.M INDUSTRY. All rights reserved.</p>
+      </div>
+      <nav class="footer-links">
+        <a href="category/bags.html">Bags</a>
+        <a href="category/shoes.html">Shoes</a>
+        <a href="category/accessories.html">Accessories</a>
+        <a href="about.html">About</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="about.html#contact">Contact</a>
+      </nav>
     </div>
   </footer>
 

@@ -1,7 +1,7 @@
 function productCard(p) {
   return (
     '<article class="card">' +
-      '<div class="card-media"><img src="' + p.image + '" alt="' + p.brand + ' ' + p.name + '" loading="lazy" style="width:100%;height:100%;object-fit:cover;"></div>' +
+      '<div class="card-media"><img src="' + p.image + '" alt="' + p.brand + ' ' + p.name + '" loading="lazy"></div>' +
       '<div class="card-body">' +
         '<span class="card-brand">' + p.brand + '</span>' +
         '<h3 class="card-name">' + p.name + '</h3>' +
@@ -12,16 +12,27 @@ function productCard(p) {
   );
 }
 
+function byIds(ids) {
+  return ids
+    .map(function (id) { return PRODUCTS.find(function (p) { return p.id === id; }); })
+    .filter(Boolean);
+}
+
 const featured = document.getElementById("featured-grid");
 if (featured) {
-  featured.innerHTML = PRODUCTS.slice(0, 6).map(productCard).join("");
+  byIds(["bag-1", "shoes-1", "bag-3", "shoes-2", "acc-3", "bag-2"])
+    .forEach(function (p) { featured.insertAdjacentHTML("beforeend", productCard(p)); });
 }
 
 const categoryGrid = document.getElementById("category-grid");
 if (categoryGrid) {
   const cat = categoryGrid.dataset.category;
-  categoryGrid.innerHTML = PRODUCTS
+  PRODUCTS
     .filter(function (p) { return p.category === cat; })
-    .map(productCard)
-    .join("");
+    .forEach(function (p) { categoryGrid.insertAdjacentHTML("beforeend", productCard(p)); });
 }
+
+document.querySelectorAll("[data-products]").forEach(function (grid) {
+  byIds(grid.dataset.products.split(","))
+    .forEach(function (p) { grid.insertAdjacentHTML("beforeend", productCard(p)); });
+});
