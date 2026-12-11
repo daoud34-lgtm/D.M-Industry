@@ -79,5 +79,32 @@ const PRODUCTS = [
     price: "\u20ac165",
     image: "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600&q=80",
     url: "https://www.farfetch.com/shopping/women/search?q=ray-ban%20aviator"
+  },
+  {
+    id: "bag-4",
+    category: "bags",
+    brand: "Mango",
+    name: "Braided Leather-Effect Tote",
+    price: "\u20ac59",
+    image: "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=600&q=80",
+    url: "https://shop.mango.com/search?q=tote%20bag"
+  },
+  {
+    id: "shoes-4",
+    category: "shoes",
+    brand: "ASOS Design",
+    name: "Pointed Slingback Heels",
+    price: "\u20ac42",
+    image: "https://images.unsplash.com/photo-1596703263926-eb0762ee17e4?w=600&q=80",
+    url: "https://www.asos.com/search/?q=slingback%20heels"
+  },
+  {
+    id: "acc-4",
+    category: "accessories",
+    brand: "NA-KD",
+    name: "Chunky Gold-Tone Hoop Earrings",
+    price: "\u20ac25",
+    image: "https://images.unsplash.com/photo-1630019852942-f89202989a59?w=600&q=80",
+    url: "https://www.na-kd.com/en/search?q=gold%20hoops"
   }
 ];

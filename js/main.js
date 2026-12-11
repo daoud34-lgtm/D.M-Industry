@@ -20,7 +20,7 @@ function byIds(ids) {
 
 const featured = document.getElementById("featured-grid");
 if (featured) {
-  byIds(["bag-1", "shoes-1", "bag-3", "shoes-2", "acc-3", "bag-2"])
+  byIds(["bag-4", "bag-1", "shoes-4", "shoes-1", "acc-4", "bag-2"])
     .forEach(function (p) { featured.insertAdjacentHTML("beforeend", productCard(p)); });
 }
 
